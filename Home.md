@@ -1,6 +1,6 @@
 
 
-# Genomic Feature Linear Mixed Model Analyses
+### Genomic Feature Linear Mixed Model Analyses
 
 The qgg package provides a range of genomic feature linear mixed modeling approaches for predicting quantitative trait phenotypes from high resolution genomic polymorphism data. Genomic features are regions on the genome that are hypothesized to be enriched for causal variants affecting the trait. Several genomic feature classes can be formed based on previous studies and different sources of information including genes, chromosomes, biological pathways, gene ontologies, sequence annotation, prior QTL regions, or other types of external evidence. Using prior information on genomic features is important because prediction is difficult for populations of unrelated individuals when the number of causal variants is low relative to the total number of polymorphisms, and causal variants individually have small effects on the traits. The models were implemented using likelihood or Bayesian methods. 
 
